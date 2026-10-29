@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iniabadi.coffee | Bersama Kami</title>
+  <meta name="description" content="iniabadi.coffee - Minuman kopi premium bergaya Italia. Rasakan kehangatan bertetangga bersama kami." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Kalam:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="#home" class="logo-wrap">
+          <span class="logo-icon">☕</span>
+          <span class="logo-text">iniabadi.coffee</span>
+        </a>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">TENTANG</a></li>
+        <li><a href="#locations" class="nav-link">LOKASI</a></li>
+        <li><a href="#products" class="nav-link">PRODUK</a></li>
+        <li><a href="#news" class="nav-link">SURAT KABAR</a></li>
+        <li><a href="#gallery" class="nav-link">GALERI</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Keranjang Belanja">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION (POLAROID STACK) ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-subtitles">
+        <span class="handwritten-sub">Berangan,</span>
+        <span class="handwritten-sub">Berkarya,</span>
+        <span class="handwritten-sub">Bertumbuh,</span>
+      </div>
+      <h1 class="hero-title">Bersama iniabadi.coffee</h1>
+      
+      <div class="hero-buttons">
+        <a href="#gallery" class="btn-tuku btn-yellow">KEGIATAN</a>
+        <a href="#products" class="btn-tuku btn-outline">TOKO</a>
+      </div>
+    </div>
+
+    <!-- Polaroid Stack Collage -->
+    <div class="polaroid-collage">
+      <div class="polaroid-card card-1">
+        <div class="polaroid-img-wrap">
+          <img src="polaroid_coffee1.png" alt="Sapa Barista Lama" />
+        </div>
+        <p class="polaroid-caption">Kegiatan:<br><strong>SAPA BARISTA LAMA</strong></p>
+      </div>
+
+      <div class="polaroid-card card-2">
+        <div class="polaroid-img-wrap">
+          <img src="polaroid_coffee2.png" alt="Bertamu ke Bandung" />
+        </div>
+        <p class="polaroid-caption">Kegiatan:<br><strong>BERTAMU KE BANDUNG</strong></p>
+      </div>
+
+      <div class="polaroid-card card-3">
+        <div class="polaroid-img-wrap">
+          <img src="golda_coffee.png" alt="Ulang Tahun Ke-9" />
+        </div>
+        <p class="polaroid-caption">Kegiatan:<br><strong>ULANG TAHUN KE-9</strong></p>
+      </div>
+
+      <div class="polaroid-card card-4">
+        <div class="polaroid-img-wrap">
+          <img src="golda_latte.png" alt="Kumpul Tetangga Baru" />
+        </div>
+        <p class="polaroid-caption">Kegiatan:<br><strong>KUMPUL TETANGGA</strong></p>
+      </div>
+
+      <div class="polaroid-card card-5">
+        <div class="polaroid-img-wrap">
+          <img src="golda_mocha.png" alt="Jelajah Cipete" />
+        </div>
+        <p class="polaroid-caption">Kegiatan:<br><strong>JELAJAH CIPETE</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOKASI TOKO ===== -->
+  <section class="locations-section" id="locations">
+    <div class="container">
+      <h2 class="tuku-heading">LOKASI KEDAI</h2>
+      
+      <div class="single-store-container">
+        <!-- KIRI: Sketch Kedai -->
+        <div class="single-store-visual">
+          <img src="coffee_shop_sketch.png" alt="Sketsa Kedai iniabadi Cipete" class="single-store-img" />
+        </div>
+        
+        <!-- KANAN: Detail Kedai -->
+        <div class="single-store-info">
+          <span class="store-badge">FLAGSHIP STORE</span>
+          <h3 class="store-name">KEDAI INIABADI BEKASI</h3>
+          
+          <div class="store-meta-group">
+            <div class="meta-item">
+              <span class="meta-label">Alamat</span>
+              <p class="meta-value">Jalan Pinus No. 16, Kabupaten Bekasi, Jawa Barat 17610</p>
+            </div>
+            
+            <div class="meta-item-row">
+              <div class="meta-item">
+                <span class="meta-label">Jam Operasional</span>
+                <p class="meta-value">Setiap Hari: 10:00 - 22:00 WIB</p>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Layanan Kami</span>
+                <p class="meta-value">Dine-in, Takeaway & Delivery</p>
+              </div>
+            </div>
+
+            <div class="meta-item-row">
+              <div class="meta-item">
+                <span class="meta-label">Hubungi Kami</span>
+                <p class="meta-value">WhatsApp: +62 855-9150-6874</p>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Media Sosial</span>
+                <p class="meta-value">IG & TikTok: @iniabadi.coffee</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="store-action-buttons">
+            <a href="https://maps.app.goo.gl/2UUnrUza5uktZUL89" target="_blank" class="btn-store btn-dark">PETUNJUK ARAH (MAPS) ➔</a>
+            <a href="#" class="btn-store btn-outline">GALERI FOTO ➔</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU INTERAKTIF INIABADI ===== -->
+  <section class="products-section" id="products">
+    <!-- KIRI: Product Visual (Lifestyle + Cutout Overlay) -->
+    <div class="products-visual-panel">
+      <div class="visual-overlay"></div>
+      <div class="visual-header">
+        <span class="visual-badge">INIABADI PRODUCT LINE</span>
+      </div>
+      
+      <!-- Selected product image floating in foreground -->
+      <div class="visual-product-wrap">
+        <img src="golda_coffee.png" alt="iniabadi Cappuccino" id="activeProductImg" class="active-product-img" />
+      </div>
+
+      <div class="visual-footer">
+        <span class="active-product-tag" id="activeProductTag">CAPPUCCINO</span>
+        <p class="active-product-formula" id="activeProductFormula">Double Espresso + Premium Milk + Italian Recipe</p>
+      </div>
+    </div>
+
+    <!-- KANAN: Product Menu -->
+    <div class="products-menu-panel">
+      <div class="menu-inner">
+        <div class="menu-header-wrap">
+          <span class="menu-small-title">PRODUCT LINE</span>
+          <h2 class="menu-main-title">PILIHAN KOPI TETANGGA</h2>
+        </div>
+
+        <!-- Category Tabs Navigation -->
+        <div class="catalog-tabs-wrap">
+          <div class="catalog-tabs">
+            <button class="catalog-tab active" data-cat="white-milk" id="tabCatWhiteMilk">WHITE-MILK</button>
+            <button class="catalog-tab" data-cat="black" id="tabCatBlack">BLACK</button>
+            <button class="catalog-tab" data-cat="non-coffee" id="tabCatNonCoffee">NON-COFFEE</button>
+            <button class="catalog-tab" data-cat="tukudapan" id="tabCatTukudapan">TUKUDAPAN</button>
+          </div>
+        </div>
+
+        <!-- Product List in 2 Columns -->
+        <div class="interactive-menu-list" id="interactiveMenuList">
+          <!-- WHITE-MILK -->
+          <div class="menu-item-row active" data-id="mini_kst" data-cat="white-milk" onclick="selectProduct('mini_kst')">
+            <div class="item-icon">☕</div>
+            <div class="item-details">
+              <span class="item-title">MINI KST</span>
+              <span class="item-desc">Kopi Susu Tetangga Mini</span>
+            </div>
+            <span class="item-price">Rp 3.000</span>
+          </div>
+
+          <div class="menu-item-row" data-id="latte" data-cat="white-milk" onclick="selectProduct('latte')">
+            <div class="item-icon">☕</div>
+            <div class="item-details">
+              <span class="item-title">LATTE</span>
+              <span class="item-desc">Creamy Espresso & Milk</span>
+            </div>
+            <span class="item-price">Rp 3.000</span>
+          </div>
+
+          <div class="menu-item-row" data-id="cappuccino" data-cat="white-milk" onclick="selectProduct('cappuccino')">
+            <div class="item-icon">☕</div>
+            <div class="item-details">
+              <span class="item-title">CAPPUCCINO</span>
+              <span class="item-desc">Classic Italian Ratio</span>
+            </div>
+            <span class="item-price">Rp 3.000</span>
+          </div>
+
+          <div class="menu-item-row" data-id="caramel" data-cat="white-milk" onclick="selectProduct('caramel')">
+            <div class="item-icon">☕</div>
+            <div class="item-details">
+              <span class="item-title">CARAMEL</span>
+              <span class="item-desc">Sweet Caramel Macchiato</span>
+            </div>
+            <span class="item-price">Rp 3.000</span>
+          </div>
+
+          <div class="menu-item-row" data-id="kst_nabati" data-cat="white-milk" onclick="selectProduct('kst_nabati')">
+            <div class="item-icon">🌿</div>
+            <div class="item-details">
+              <span class="item-title">KST NABATI</span>
+              <span class="item-desc">Plant-Based Oats Milk</span>
+            </div>
+            <span class="item-price">Rp 3.500</span>
+          </div>
+
+          <!-- BLACK -->
+          <div class="menu-item-row" data-id="mocha" data-cat="black" onclick="selectProduct('mocha')">
+            <div class="item-icon">☕</div>
+            <div class="item-details">
+              <span class="item-title">MOCHA</span>
+              <span class="item-desc">Espresso with Cocoa Blend</span>
+            </div>
+            <span class="item-price">Rp 3.000</span>
+          </div>
+
+          <div class="menu-item-row" data-id="black_coffee" data-cat="black" onclick="selectProduct('black_coffee')">
+            <div class="item-icon">☕</div>
+            <div class="item-details">
+              <span class="item-title">BLACK COFFEE</span>
+              <span class="item-desc">Pure Arabica Black Coffee</span>
+            </div>
+            <span class="item-price">Rp 2.500</span>
+          </div>
+
+          <div class="menu-item-row" data-id="espresso" data-cat="black" onclick="selectProduct('espresso')">
+            <div class="item-icon">☕</div>
+            <div class="item-details">
+              <span class="item-title">ESPRESSO</span>
+              <span class="item-desc">Pure Intense Coffee Shot</span>
+            </div>
+            <span class="item-price">Rp 2.000</span>
+          </div>
+
+          <!-- NON-COFFEE -->
+          <div class="menu-item-row" data-id="chocolate" data-cat="non-coffee" onclick="selectProduct('chocolate')">
+            <div class="item-icon">🍫</div>
+            <div class="item-details">
+              <span class="item-title">CHOCOLATE</span>
+              <span class="item-desc">Premium Rich Cocoa</span>
+            </div>
+            <span class="item-price">Rp 3.000</span>
+          </div>
+
+          <div class="menu-item-row" data-id="matcha" data-cat="non-coffee" onclick="selectProduct('matcha')">
+            <div class="item-icon">🍵</div>
+            <div class="item-details">
+              <span class="item-title">MATCHA LATTE</span>
+              <span class="item-desc">Uji Matcha with Milk</span>
+            </div>
+            <span class="item-price">Rp 3.500</span>
+          </div>
+
+          <!-- TUKUDAPAN -->
+          <div class="menu-item-row" data-id="donut" data-cat="tukudapan" onclick="selectProduct('donut')">
+            <div class="item-icon">🍩</div>
+            <div class="item-details">
+              <span class="item-title">DONAT KAMPOENG</span>
+              <span class="item-desc">Classic Powdered Donut</span>
+            </div>
+            <span class="item-price">Rp 2.000</span>
+          </div>
+
+          <div class="menu-item-row" data-id="banana_bread" data-cat="tukudapan" onclick="selectProduct('banana_bread')">
+            <div class="item-icon">🍰</div>
+            <div class="item-details">
+              <span class="item-title">BOLU PISANG</span>
+              <span class="item-desc">Warm Sweet Banana Cake</span>
+            </div>
+            <span class="item-price">Rp 2.500</span>
+          </div>
+        </div>
+
+        <!-- Details Decorative line / note -->
+        <div class="menu-divider-text">
+          <span>100% Arabica Coffee Beans & Premium Local Ingredients</span>
+        </div>
+
+        <!-- Ingredients Display Node (Grid of ingredients helper) -->
+        <div class="composition-container">
+          <div class="ingredients-grid" id="ingredientsGrid">
+            <div class="ingredient-node active" data-ing="espresso">
+              <div class="node-icon">☕</div>
+              <span>Espresso</span>
+            </div>
+            <div class="ingredient-node active" data-ing="milk">
+              <div class="node-icon">🥛</div>
+              <span>Fresh Milk</span>
+            </div>
+            <div class="ingredient-node" data-ing="cocoa">
+              <div class="node-icon">🍫</div>
+              <span>Premium Cocoa</span>
+            </div>
+            <div class="ingredient-node active" data-ing="creamer">
+              <div class="node-icon">☁️</div>
+              <span>Creamer</span>
+            </div>
+            <div class="ingredient-node" data-ing="sugar">
+              <div class="node-icon">🍯</div>
+              <span>Aren Nectar</span>
+            </div>
+            <div class="ingredient-node active" data-ing="golda-recipe">
+              <div class="node-icon">🇮🇹</div>
+              <span>Italian Blend</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Platforms & Cart Action -->
+        <div class="menu-action-panel">
+          <button class="btn-tuku btn-yellow" id="actionAddToCartBtn" onclick="addSelectedToCart()">
+            TAMBAH KE KERANJANG
+          </button>
+          
+          <div class="delivery-platforms">
+            <span>Beli online cepat lewat:</span>
+            <div class="platform-links">
+              <a href="#" class="platform-badge platform-gojek">Gofood</a>
+              <a href="#" class="platform-badge platform-grab">Grabfood</a>
+              <a href="#" class="platform-badge platform-shopee">Shopee</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMMUNITY PHOTO CUTOUT BANNER ===== -->
+  <section class="community-banner">
+    <div class="community-bg-overlay"></div>
+    <div class="community-content">
+      <h2 class="handwritten-large">"Berawal dari tetangga, berakhir jadi keluarga"</h2>
+      <a href="#about" class="community-link">BACA CERITA KAMI ➔</a>
+    </div>
+  </section>
+
+  <!-- ===== MENU MAKANAN (FOOD SECTION) ===== -->
+  <section class="food-section" id="food">
+    <!-- KIRI: Daftar Menu Makanan -->
+    <div class="food-menu-panel">
+      <div class="food-panel-eyebrow">FOOD MENU</div>
+      <h2 class="food-panel-title">PILIHAN TETANGGA LAPAR</h2>
+
+      <!-- Tabs Kategori -->
+      <div class="food-tab-bar" id="foodTabBar">
+        <button class="food-tab active" data-cat="sarapan" onclick="switchFoodTab(this)">SARAPAN</button>
+        <button class="food-tab" data-cat="cemilan" onclick="switchFoodTab(this)">CEMILAN</button>
+        <button class="food-tab" data-cat="jajanan" onclick="switchFoodTab(this)">JAJANAN</button>
+      </div>
+
+      <!-- Grid Produk Makanan -->
+      <div class="food-item-grid" id="foodItemGrid">
+
+        <!-- ===== SARAPAN ===== -->
+        <div class="food-item-row active-food-item" data-cat="sarapan" data-img="roti_bakar_madu.png" data-desc="Roti panggang madu + mentega segar" data-tag="SARAPAN" onclick="selectFood(this)">
+          <div class="food-item-icon">🍞</div>
+          <div class="food-item-info">
+            <span class="food-item-name">ROTI BAKAR MADU</span>
+            <span class="food-item-sub">Toasted Bread + Butter & Honey</span>
+          </div>
+          <span class="food-item-price">Rp 12.000</span>
+        </div>
+
+        <div class="food-item-row" data-cat="sarapan" data-img="sandwich_telur.png" data-desc="Sandwich telur ceplok, selada segar, tomat" data-tag="SARAPAN" onclick="selectFood(this)">
+          <div class="food-item-icon">🥪</div>
+          <div class="food-item-info">
+            <span class="food-item-name">SANDWICH TELUR</span>
+            <span class="food-item-sub">Fried Egg, Lettuce & Tomato</span>
+          </div>
+          <span class="food-item-price">Rp 18.000</span>
+        </div>
+
+        <!-- ===== CEMILAN ===== -->
+        <div class="food-item-row" data-cat="cemilan" data-img="pisang_goreng_crispy.png" data-desc="Pisang goreng crispy, renyah di luar lembut di dalam" data-tag="CEMILAN" onclick="selectFood(this)">
+          <div class="food-item-icon">🍌</div>
+          <div class="food-item-info">
+            <span class="food-item-name">PISANG GORENG CRISPY</span>
+            <span class="food-item-sub">Fried Banana, Crunchy Batter</span>
+          </div>
+          <span class="food-item-price">Rp 10.000</span>
+        </div>
+
+        <div class="food-item-row" data-cat="cemilan" data-img="singkong_keju.png" data-desc="Singkong goreng dengan lelehan keju mozzarella" data-tag="CEMILAN" onclick="selectFood(this)">
+          <div class="food-item-icon">🧀</div>
+          <div class="food-item-info">
+            <span class="food-item-name">SINGKONG GORENG KEJU</span>
+            <span class="food-item-sub">Fried Cassava + Melted Mozzarella</span>
+          </div>
+          <span class="food-item-price">Rp 14.000</span>
+        </div>
+
+        <!-- ===== JAJANAN ===== -->
+        <div class="food-item-row" data-cat="jajanan" data-img="donat_kampoeng.png" data-desc="Donat kampung klasik, tabur gula halus" data-tag="JAJANAN" onclick="selectFood(this)">
+          <div class="food-item-icon">🍩</div>
+          <div class="food-item-info">
+            <span class="food-item-name">DONAT KAMPOENG</span>
+            <span class="food-item-sub">Classic Donut, Powdered Sugar</span>
+          </div>
+          <span class="food-item-price">Rp 7.000</span>
+        </div>
+
+        <div class="food-item-row" data-cat="jajanan" data-img="klepon_ubi.png" data-desc="Klepon ubi ungu isi gula merah, balut kelapa parut" data-tag="JAJANAN" onclick="selectFood(this)">
+          <div class="food-item-icon">🟢</div>
+          <div class="food-item-info">
+            <span class="food-item-name">KLEPON UBI</span>
+            <span class="food-item-sub">Purple Yam, Palm Sugar & Coconut</span>
+          </div>
+          <span class="food-item-price">Rp 9.000</span>
+        </div>
+
+      </div>
+
+      <!-- Add to Cart -->
+      <div class="food-action-bar">
+        <button class="food-add-btn" id="foodAddBtn" onclick="addSelectedFoodToCart()">TAMBAH KE KERANJANG</button>
+        <div class="food-order-platforms">
+          <span class="food-order-label">PESAN LEWAT:</span>
+          <a href="#" class="platform-badge gofood">Gofood</a>
+          <a href="#" class="platform-badge grabfood">Grabfood</a>
+          <a href="#" class="platform-badge shopee">Shopee</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- KANAN: Visual Makanan Aktif -->
+    <div class="food-visual-panel">
+      <div class="food-panel-label">INIABADI FOOD MENU</div>
+      <div class="food-active-img-wrap">
+        <img src="roti_bakar_madu.png" alt="Menu Makanan Aktif" id="activeFoodImg" class="food-active-img" />
+      </div>
+      <div class="food-active-caption" id="activeFoodCaption">
+        <span class="food-caption-tag" id="activeFoodTag">SARAPAN</span>
+        <p id="activeFoodDesc">Roti panggang madu + mentega segar</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== SURAT KABAR / BOARD SECTION ===== -->
+  <section class="news-section" id="news">
+    <div class="container">
+      <h2 class="tuku-heading">SURAT KABAR INIABADI</h2>
+      
+      <div class="corkboard">
+        <!-- Post 1 -->
+        <div class="news-card">
+          <span class="news-tag">#KABARTETANGGA</span>
+          <img src="polaroid_coffee2.png" alt="Kolaborasi Menyenangkan" class="news-img" />
+          <h3 class="news-title">Kolaborasi Menyenangkan Bersama Tetangga Cipete</h3>
+          <p class="news-date">15 AGUSTUS 2026</p>
+          <a href="#" class="news-link">BACA SELENGKAPNYA ➔</a>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="news-card">
+          <span class="news-tag">#DONASIPEDULI</span>
+          <img src="polaroid_coffee1.png" alt="Aksi Sosial Barista" class="news-img" />
+          <h3 class="news-title">Bertamu & Berbagi: Aksi Sosial Barista iniabadi di Bandung</h3>
+          <p class="news-date">02 AGUSTUS 2026</p>
+          <a href="#" class="news-link">BACA SELENGKAPNYA ➔</a>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="news-card">
+          <span class="news-tag">#KELUARGATUKU</span>
+          <img src="coffee_shop_sketch.png" alt="Ulang Tahun Ke-9" class="news-img" />
+          <h3 class="news-title">Merayakan 9 Tahun Perjalanan Bersama Kopi Tetangga</h3>
+          <p class="news-date">24 JULI 2026</p>
+          <a href="#" class="news-link">BACA SELENGKAPNYA ➔</a>
+        </div>
+
+        <!-- Post 4 -->
+        <div class="news-card">
+          <span class="news-tag">#KOMUNITASKITA</span>
+          <img src="komunitas_iniabadi.png" alt="Komunitas iniabadi" class="news-img" />
+          <h3 class="news-title">Keseruan Kelas Menyeduh Kopi Bersama Barista iniabadi</h3>
+          <p class="news-date">10 JULI 2026</p>
+          <a href="#" class="news-link">BACA SELENGKAPNYA ➔</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT BRAND ===== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-desc">
+          <h2 class="tuku-heading text-left">BERAWAL DARI WARGA,<br>BERAKHIR JADI KELUARGA.</h2>
+          <p class="about-text">iniabadi.coffee hadir sebagai perwujudan rasa syukur dan kehangatan bertetangga di Indonesia. Terinspirasi dari resep kopi khas Italia yang disederhanakan agar pas di lidah masyarakat lokal.</p>
+          <p class="about-text">Kami percaya bahwa segelas kopi bukan hanya tentang kafein, tapi tentang ikatan silaturahmi yang terjalin erat antar tetangga, barista, dan komunitas sekitar.</p>
+        </div>
+        <div class="about-polaroid-wrap">
+          <div class="polaroid-card main-about-polaroid">
+            <img src="polaroid_coffee2.png" alt="Keluarga iniabadi.coffee" />
+            <p class="polaroid-caption text-center">Tetangga Dekat Rumah, 2026</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER (TUKU STYLE) ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        
+        <!-- Kolom 1: Cek Lokasi Terdekat -->
+        <div class="footer-col-location">
+          <h4 class="footer-heading">CEK LOKASI INIABADI TERDEKAT</h4>
+          <div class="location-slider">
+            <div class="slider-wrapper" id="sliderWrapper">
+              <!-- Slide 1 -->
+              <div class="location-slide active">
+                <div class="slide-sketch">
+                  <img src="coffee_shop_sketch.png" alt="Sketch Store" />
+                </div>
+                <div class="slide-info">
+                  <h5>KEDAI INIABADI BEKASI</h5>
+                  <p>Kabupaten Bekasi</p>
+                  <div class="slide-actions">
+                    <a href="https://maps.app.goo.gl/2UUnrUza5uktZUL89" target="_blank" class="slide-link">Petunjuk arah ➔</a>
+                    <a href="#locations" class="slide-link">Detail Toko ➔</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Slide 2 -->
+              <div class="location-slide">
+                <div class="slide-sketch">
+                  <img src="coffee_shop_sketch.png" alt="Sketch Store" />
+                </div>
+                <div class="slide-info">
+                  <h5>KEDAI INIABADI CIPETE</h5>
+                  <p>Segera Hadir (Rencana Ekspansi)</p>
+                  <div class="slide-actions">
+                    <a href="#" class="slide-link">Hubungi Kami ➔</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="slider-controls">
+              <button class="slider-btn" id="prevSlideBtn">◀ SEBELUMNYA</button>
+              <button class="slider-btn" id="nextSlideBtn">SELANJUTNYA ▶</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom 2: Maka Group Links -->
+        <div class="footer-col-links">
+          <h4 class="footer-heading">INIABADI GROUP</h4>
+          <ul class="footer-list">
+            <li><a href="#">Makna Angan</a></li>
+            <li><a href="#">Karya Andanu</a></li>
+            <li><a href="#">Toodz House</a></li>
+            <li><a href="#">Beragam Rasa Indonesia</a></li>
+            <li><a href="#">Toho Cafe</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 3: Info Tuku Links -->
+        <div class="footer-col-links">
+          <h4 class="footer-heading">INFO INIABADI</h4>
+          <ul class="footer-list">
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#products">Produk</a></li>
+            <li><a href="#locations">Lokasi Toko</a></li>
+            <li><a href="#news">Surat Kabar</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 4: Socials & Kontak -->
+        <div class="footer-col-socials">
+          <h4 class="footer-heading">JAGA IKATAN PERTETANGGAAN!</h4>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/iniabadi.coffee" target="_blank" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="https://www.tiktok.com/@iniabadi.coffee" target="_blank" class="social-icon" aria-label="TikTok">🎵</a>
+            <a href="https://wa.me/6285591506874" target="_blank" class="social-icon" aria-label="WhatsApp">💬</a>
+          </div>
+          <div class="footer-wa-block">
+            <span class="footer-wa-label">HUBUNGI & PESAN LANGSUNG</span>
+            <a href="https://wa.me/6285591506874" target="_blank" class="footer-wa-btn">
+              <span>💬 WhatsApp Kami</span>
+              <span class="footer-wa-number">+62 855-9150-6874</span>
+            </a>
+            <p class="footer-wa-hours">Buka Setiap Hari · 10:00 – 22:00 WIB</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-links">
+          <a href="#">SYARAT DAN KETENTUAN</a>
+          <a href="#">KEBIJAKAN PRIVASI</a>
+        </div>
+        <p class="copyright">©2026 PT KARYA TETANGGA INIABADI COFFEE.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART SIDEBAR (FULLSCREEN SPLIT) ===== -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <!-- LEFT PANEL: Brand Promo & Summary -->
+    <div class="cart-left-panel">
+      <div class="cart-brand-block">
+        <div class="cart-brand-name">iniabadi.coffee</div>
+        <div class="cart-brand-tagline">Rasa kopi abadi, hangat bertetangga bersama kami.</div>
+      </div>
+      
+      <!-- Summary Block (shown/hidden dynamically by app.js updateCartUI via #cartFooter) -->
+      <div class="cart-summary-block" id="cartFooter" style="display:none">
+        <div class="cart-summary-title">Ringkasan Pesanan</div>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">Rp 0</span>
+        </div>
+        <div class="summary-row">
+          <span>Ongkir</span>
+          <span id="cartOngkir">Gratis 🎉</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <span id="cartTotal">Rp 0</span>
+        </div>
+        <button class="cart-checkout-btn" id="checkoutBtn" onclick="checkout()">
+          BAYAR SEKARANG 💳
+        </button>
+      </div>
+    </div>
+    
+    <!-- RIGHT PANEL: Items List -->
+    <div class="cart-right-panel">
+      <div class="cart-header">
+        <h3>🛒 Keranjang Belanja</h3>
+        <button class="cart-close" id="cartClose" onclick="toggleCart()" aria-label="Tutup keranjang">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty" id="cartEmpty">
+          <div class="cart-empty-icon">🛒</div>
+          <p>Keranjang belanja Anda kosong</p>
+          <a href="#products" class="btn-tuku btn-yellow btn-sm" onclick="toggleCart()">Mulai Belanja</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast"></div>
+
+</body>
+<script src="app.js"></script>
+</html>
